@@ -1,0 +1,21 @@
+/* Custom color */
+:root {
+  --primary-color-main: #da2929;
+  --primary-color-dark: #971919;
+  --primary-color-light: #da292950;
+
+  --dark-color: #2b2b2b;
+  --light-color: #eeeeee;
+
+  --success-color: #27ae60;
+  --error-color: #e74c3c;
+
+  --skeleton-base-color: #eeeeee;
+  --skeleton-highlight-color: #f5f5f5;
+
+  --link-color: #0061fe;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}

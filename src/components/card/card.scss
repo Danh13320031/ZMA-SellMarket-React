@@ -1,0 +1,52 @@
+.product-card-bg {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  overflow: hidden;
+
+  & .product-card-img {
+    border-radius: 0.5rem;
+    cursor: pointer;
+  }
+
+  & .product-card-content {
+    width: 100%;
+    overflow-x: scroll;
+    padding: 8px 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    & .product-card-title {
+      cursor: pointer;
+    }
+
+    & .product-card-money {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      & .product-card-price {
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--primary-color-main);
+      }
+
+      & .product-card-button {
+        background: none;
+        border: 1px solid var(--primary-color-main);
+        color: var(--primary-color-main);
+        border-radius: 0.5rem;
+        cursor: pointer;
+        position: relative;
+
+        & .product-card-icon {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+        }
+      }
+    }
+  }
+}

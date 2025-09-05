@@ -1,0 +1,102 @@
+#account {
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 50px;
+
+  & .account-header {
+    width: 100%;
+    position: relative;
+    aspect-ratio: 1/1;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    overflow: hidden;
+
+    & .account-header-img-cover {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 600;
+      object-fit: cover;
+    }
+
+    & .account-header-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 601;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.233);
+    }
+
+    & .account-header-info {
+      position: absolute;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.705);
+      top: 50%;
+      left: 50%;
+      z-index: 602;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.2rem;
+      border-radius: 0.5rem;
+
+      & .account-header-info-name {
+        color: var(--primary-color-main);
+      }
+
+      & .account-header-info-email {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        & .account-header-email-icon {
+          color: var(--primary-color-main);
+        }
+      }
+    }
+  }
+
+  & .account-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    & .account-body-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+
+      & .account-body-list-item {
+        background: white;
+        border-radius: 0.5rem;
+
+        & .account-body-list-icon {
+          color: var(--primary-color-main);
+          border: 1px solid var(--primary-color-main);
+          background: var(--primary-color-light);
+        }
+      }
+    }
+  }
+
+  & .account-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    & .account-footer-button {
+      background: none;
+      color: var(--primary-color-main);
+      border: 1px solid var(--primary-color-main);
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+  }
+}

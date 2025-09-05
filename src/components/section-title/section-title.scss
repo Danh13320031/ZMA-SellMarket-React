@@ -1,0 +1,11 @@
+#section-title {
+  & .section-title-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--primary-color-main);
+  }
+
+  & .section-title-line {
+    border: 0.5px solid var(--primary-color-main);
+  }
+}
